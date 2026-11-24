@@ -507,3 +507,7 @@ npm run wyscan -- scan ./project
 ## License
 
 Apache-2.0. See `LICENSE`.
+
+## Author
+
+Built by [Aryan Haghighi](https://www.aryanhaghighi.com) at [Plarix](https://plarix.dev). To cite it, use `CITATION.cff` (GitHub's "Cite this repository" button).

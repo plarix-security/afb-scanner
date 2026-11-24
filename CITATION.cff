@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "WyScan"
+type: software
+authors:
+  - given-names: Aryan
+    family-names: Haghighi
+    alias: CipherDriftX
+    website: "https://www.aryanhaghighi.com"
+repository-code: "https://github.com/plarix-ai/wyscan"
+abstract: "Static security scanner for AI agents and MCP servers. It traces what an agent's tools can reach and maps findings to the OWASP Agentic AI Top 10."
+keywords:
+  - "AI agents"
+  - "agent security"
+  - "static analysis"
+  - "MCP"
+  - "OWASP"
+  - "tree-sitter"
+version: "2.1.0"
+license: Apache-2.0
